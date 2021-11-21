@@ -23,10 +23,3 @@
     url: '{{ genesis }}'
     dest: '/home/{{ ansible_user }}/{{ folder }}/config/genesis.json'
     mode: '0644'
-
-- name: Enable prometheus on the config.toml file
-  lineinfile:
-    path: '/home/{{ ansible_user }}/{{ folder }}/config/config.toml'
-    regexp: 'prometheus = false'
-    line: 'prometheus = true'
-    state: present
