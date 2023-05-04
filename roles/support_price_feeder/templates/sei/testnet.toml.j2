@@ -4,7 +4,7 @@ enable_server = true
 enable_voter = true
 
 [server]
-listen_addr = "0.0.0.0:7171"
+listen_addr = "0.0.0.0:{{ custom_port_prefix }}71"
 read_timeout = "20s"
 verbose_cors = true
 write_timeout = "20s"
@@ -78,7 +78,7 @@ tmrpc_endpoint = "http://localhost:{{ custom_port_prefix }}57"
 enable_hostname = true
 enable_hostname_label = true
 enable_service_label = true
-enabled = true
+# enabled = true
 global-labels = [["chain_id", "{{ chain_id }}"]]
 service_name = "price-feeder"
 prometheus_retention = 60
